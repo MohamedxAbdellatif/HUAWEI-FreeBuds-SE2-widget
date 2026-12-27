@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Compact 4x1 widget: title/status on the left, battery rings on the right -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:background="@drawable/widget_bg">
+
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1.1"
+        android:layout_height="match_parent" android:orientation="vertical"
+        android:gravity="center_vertical">
+        <TextView android:id="@+id/title" android:text="FreeBuds SE 2"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#14161A" android:textSize="14sp" android:textStyle="bold" />
+        <TextView android:id="@+id/status" android:text=""
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#8A8F98" android:textSize="10sp" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/rings_row"
+        android:layout_width="0dp" android:layout_weight="2"
+        android:layout_height="match_parent" android:orientation="horizontal"
+        android:gravity="center">
+        <ImageView android:id="@+id/ring_left"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:scaleType="fitCenter" />
+        <ImageView android:id="@+id/ring_right"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:scaleType="fitCenter" />
+        <ImageView android:id="@+id/ring_case"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:scaleType="fitCenter" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/empty_text" android:text=""
+        android:layout_width="0dp" android:layout_weight="2"
+        android:layout_height="match_parent" android:gravity="center"
+        android:visibility="gone"
+        android:textColor="#8A8F98" android:textSize="11sp" />
+
+    <Button android:id="@+id/btn_refresh" android:text="↻"
+        android:layout_width="32dp" android:layout_height="32dp"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="6dp" android:padding="0dp"
+        android:textColor="#14161A" android:background="@drawable/btn_bg" />
+</LinearLayout>

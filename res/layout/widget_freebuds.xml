@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="14dp"
+    android:background="@drawable/widget_bg">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView android:id="@+id/title" android:text="FreeBuds SE 2"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:textColor="#14161A" android:textSize="15sp" android:textStyle="bold" />
+        <TextView android:id="@+id/status" android:text=""
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#8A8F98" android:textSize="11sp" />
+        <Button android:id="@+id/btn_refresh" android:text="↻"
+            android:layout_width="36dp" android:layout_height="28dp"
+            android:layout_marginStart="8dp" android:padding="0dp"
+            android:textColor="#14161A" android:background="@drawable/btn_bg" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/rings_row"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="horizontal"
+        android:gravity="center" android:layout_marginTop="4dp">
+        <ImageView android:id="@+id/ring_left"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:scaleType="fitCenter" />
+        <ImageView android:id="@+id/ring_right"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:scaleType="fitCenter" />
+        <ImageView android:id="@+id/ring_case"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:scaleType="fitCenter" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/empty_text" android:text=""
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:visibility="gone"
+        android:textColor="#8A8F98" android:textSize="12sp"
+        android:paddingTop="18dp" android:paddingBottom="18dp" />
+
+</LinearLayout>
